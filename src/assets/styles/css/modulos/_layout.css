@@ -1,5 +1,5 @@
 .main-header {
-  height: 4dvh;
+  height: 1.5rem;
   width: 100%;
   box-shadow: var(--sombra-l);
   display: flex;
@@ -12,14 +12,14 @@
 
 .main-header h1 {
   margin: 0;
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   font-weight: 400;
   color: var(--cafe-oscuro-polleria);
 }
 
 /* ======= Barra de Navegacion ======= */
 .main-nav {
-  height: 10dvh;
+  height: 4rem;
   width: 100%;
   box-sizing: border-box;
   background-color: var(--amarillo-fondo-polleria);
@@ -43,11 +43,8 @@
   border-radius: var(--radio-borde-m);
   box-shadow: var(--sombra-m);
   box-sizing: border-box;
-  padding: var(--espacio-xs);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--espacio-xxs);
+  margin: 0;
+  padding: var(--espacio-xxs);
 }
 
 .main-nav ul li svg {
@@ -55,6 +52,10 @@
 }
 
 .main-nav ul li a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-xxs);
   font-size: var(--tamano-s);
   color: var(--cafe-claro-polleria);
 }

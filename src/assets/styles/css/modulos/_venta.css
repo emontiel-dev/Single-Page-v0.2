@@ -21,8 +21,9 @@
 /* == Contenedor isla == */
 .catalogo-container .catalogo-isla {
   display: flex;  
+  flex-wrap: nowrap;
   justify-content: center;
-  gap: var(--espacio-xs);
+  gap: var(--espacio-xxs);
 
 }
 
@@ -33,8 +34,11 @@
   align-items: center;
   justify-content: center;
   padding: var(--espacio-xxs);
-  width: var(--tamano-xxll);
+  width: auto;
   gap: var(--espacio-xxs);
+  flex-grow: 1; /* Hace que el elemento crezca */
+  flex-shrink: 1; /* Permite que el elemento se encoja si es necesario */
+  flex-basis: 0; /* Punto de partida para el tamaño antes de crecer/encogerse */
   background-color: var(--amarillo-fondo-polleria);
   border: 1px solid var(--gris-borde-sutil);
   border-radius: var(--radio-borde-m);
@@ -86,86 +90,84 @@
   
 }
 
-/* ===== Estilos contenedor de catálogo ===== */
+/* ===== Estilos contenedor del carrito ===== */
 .carrito-container {
+  padding: var(--espacio-s);
   border: 1px solid var(--gris-borde-sutil);
   border-radius: var(--radio-borde-l);
   display: flex;
   flex-direction: column;
   justify-content: center;
+  gap: var(--espacio-s);
+  /* flex-grow se aplica en el contenedor padre, 'venta-container', para la distribución de espacio. */
 }
 
-.carrito-container .carrito-tabla {
-  border: 1px solid var(--gris-borde-sutil);
-  border-radius: var(--radio-borde-m) var(--radio-borde-m) 0 0;
+.carrito-tabla {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Permite que la tabla ocupe el espacio disponible */
+  overflow: auto; /* Oculta el desbordamiento del contenedor de la tabla */
 }
 
-.carrito-container .carrito-tabla .tabla-header {
+/* === Contenedor para el scroll de la lista de productos === */
+.lista-items {
+  overflow-y: auto; /* Permite el scroll vertical si es necesario */
+  padding-right: var(--espacio-s); /* Espacio para la barra de scroll */
+}
+
+.cabecera {
   display: flex;
   justify-content: space-between;
-
-  padding: var(--espacio-xxs) var(--espacio-s);
-  background-color: var(--amarillo-fondo-polleria);
-  border: 1px solid var(--gris-borde-sutil);
+  padding: 0 var(--espacio-s) var(--espacio-xxs) var(--espacio-s);
+  border-bottom: 1px solid var(--gris-borde-sutil);
   border-radius: var(--radio-borde-m) var(--radio-borde-m) 0 0;
-
+  
+  background-color: var(--amarillo-fondo-polleria);
   color: var(--cafe-oscuro-polleria);
   font-weight: 600;
   font-size: var(--tamano-m);
+  flex-shrink: 0; /* Asegura que el encabezado no se encoja al hacer scroll */
 }
 
-.carrito-container .carrito-tabla .item-fila {
+.fila {
   display: flex;
   flex-direction: row;
   align-items: center;
   gap: var(--espacio-s);
-  padding: var(--espacio-xs) var(--espacio-s);
-  /*position: relative;*/
+  padding: var(--espacio-xxs) var(--espacio-s);
 }
 
-/*.carrito-container .carrito-tabla .item-fila::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 15%;
-  background-color: var(--cafe-oscuro-polleria);
-  width: 75%;
-  height: 1px;
-}*/
-
-.carrito-container .carrito-tabla .item-fila .producto {
+.fila .producto {
   display: flex;
   flex-direction: column;
   flex-grow: 2;
 }
 
-.carrito-container .carrito-tabla .item-fila .producto .nombre-corte{
+.fila .producto .nombre-corte{
   font-weight: 500;
   font-size: 1.1rem;
 }
 
-.carrito-container .carrito-tabla .item-fila .producto .peso-precio{
+.fila .producto .peso-precio{
   font-weight: 500;
   font-size: 0.9rem;
 }
 
-.carrito-container .carrito-tabla .item-fila .costo {
+.fila .costo {
   flex-grow: 1;
   text-align: right;
   font-weight: 500;
   font-size: 1.1rem;
 }
 
-/* ===== Estilos isla carrito =====*/
-
-.carrito-container .carrito-isla {
+/* ===== Estilos de los botones del carrito (isla) ===== */
+.carrito-isla {
   display: flex;
   justify-content: center;
   gap: var(--espacio-xs); 
-  padding: var(--espacio-xs);
 }
 
-.carrito-container .carrito-isla .btn-isla {
+.carrito-isla .btn-isla {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -177,16 +179,14 @@
   border-radius: var(--radio-borde-m);
 }
 
-
-.carrito-container .carrito-isla .btn-isla svg {
+.carrito-isla .btn-isla svg {
   width: var(--tamano-l);
   height: var(--tamano-l);
   color: var(--anaranjado-oscuro-polleria);
   flex-grow: 1;
 }
 
-
-.carrito-container .carrito-isla .btn-isla span {
+.carrito-isla .btn-isla span {
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
@@ -194,4 +194,3 @@
   color: var(--cafe-oscuro-polleria);
   flex-grow: 2;
 }
-

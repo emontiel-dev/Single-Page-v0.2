@@ -202,5 +202,5 @@ small {
 
 .app {
  width: 100%;
- height: calc(-4dvh + 100dvh - 10dvh);
+ height: calc(-1.5rem + 100dvh - 4rem);
 }
