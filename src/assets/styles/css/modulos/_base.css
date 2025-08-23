@@ -1,0 +1,206 @@
+/* =========================================================================== */
+/* 2. base/_reset.css                                                          */
+/* =========================================================================== */
+/* Reseteo Básico */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* Incluye padding y border en el ancho/alto total */
+  margin: 0; /* Elimina los márgenes predeterminados */
+  padding: 0; /* Elimina los paddings predeterminados */
+}
+
+/* Estilos Globales para HTML y Body */
+html {
+  scroll-behavior: smooth; /* Habilita el desplazamiento suave para los anclas */
+}
+
+body {
+  font-family: var(--fuente-principal); /* Fuente principal de la aplicación */
+  background-color: var(--amarillo-fondo-polleria); /* Color de fondo general */
+  color: var(--negro); /* Color de texto principal */
+  -webkit-font-smoothing: antialiased; /* Suavizado de fuente para Webkit */
+  -moz-osx-font-smoothing: grayscale; /* Suavizado de fuente para Firefox */
+  overflow-x: hidden; /* Previene el desbordamiento horizontal */
+}
+
+/* Estilo de la barra de desplazamiento (para navegadores Webkit como Chrome/Safari) */
+body::-webkit-scrollbar {
+  width: var(--tamano-xs); /* Ancho de la barra de desplazamiento vertical */
+}
+body::-webkit-scrollbar-track {
+  background: var(--gris-fondo-claro); /* Fondo de la pista de la barra */
+}
+body::-webkit-scrollbar-thumb {
+  background-color: var(
+    --cafe-claro-polleria
+  ); /* Color del "pulgar" de la barra */
+  border-radius: var(
+    --radio-borde-pill
+  ); /* Bordes redondeados para el pulgar */
+}
+body::-webkit-scrollbar-thumb:hover {
+  background-color: var(--cafe-oscuro-polleria); /* Color al pasar el ratón */
+}
+
+/* Asegura que las imágenes y videos sean responsivos */
+img,
+video {
+  max-width: 100%; /* No excede el ancho de su contenedor */
+  height: auto; /* Mantiene la relación de aspecto */
+  display: block; /* Evita espacio adicional debajo de las imágenes */
+}
+
+/* Soporte para Movimiento Reducido */
+/* Deshabilita animaciones y transiciones para usuarios con preferencias de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+  *,
+  ::after,
+  ::before {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+    transition-delay: 0ms !important;
+  }
+  /* Clases específicas que podrían tener animaciones si se definen */
+  .animated,
+  .fade-in-element {
+    animation: none !important;
+  }
+}
+
+/* =========================================================================== */
+/* 3. base/_typography.css                                                     */
+/* =========================================================================== */
+/* Estilos de encabezados */
+/* =========================================================================== */
+/* 3. base/_typography.css                                                     */
+/* =========================================================================== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--fuente-principal);
+  color: var(--negro);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: var(--tamano-xl); /* 2rem */
+  line-height: 1.1;
+  margin-bottom: var(--tamano-s);
+}
+
+h2 {
+  font-size: var(--tamano-l); /* 1.5rem */
+  line-height: 1.2;
+  margin-bottom: var(--tamano-s);
+}
+
+h3 {
+  font-size: var(--tamano-m); /* 1rem */
+  line-height: 1.3;
+  margin-bottom: var(--tamano-xs);
+}
+
+h4 {
+  font-size: var(--tamano-s); /* 0.75rem */
+  line-height: 1.4;
+  margin-bottom: var(--tamano-xxs);
+}
+
+h5 {
+  font-size: var(--tamano-xs); /* 0.5rem */
+  line-height: 1.5;
+}
+
+h6 {
+  font-size: var(--tamano-xs); /* 0.5rem */
+  color: var(--gris-texto-secundario);
+  line-height: 1.6;
+}
+
+/* Estilos de párrafos */
+p {
+  margin-bottom: var(--espacio-s); /* Espacio entre párrafos */
+  font-family: var(--fuente-secundaria);
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+/* Último párrafo de un contenedor sin margen inferior */
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* Estilos de enlaces */
+a {
+  text-decoration: none; /* Sin subrayado por defecto */
+  color: var(--negro); /* Color de acento */
+  transition: color var(--transicion-rapida); /* Transición suave al pasar el ratón */
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--cafe-polleria-hover); /* Cambio de color al interactuar */
+  outline: none; /* Elimina el contorno de foco predeterminado */
+}
+
+/* Estilos para listas */
+ul,
+ol {
+  font-family: var(--fuente-secundaria);
+  margin-left: var(--espacio-m); /* Indentación para listas */
+  margin-bottom: var(--espacio-m);
+  padding: 0; /* Asegura que no haya padding adicional */
+}
+
+ul {
+  list-style: disc; /* Viñetas por defecto */
+}
+
+ol {
+  list-style: decimal; /* Números por defecto */
+}
+
+li {
+  font-family: var(--fuente-secundaria);
+  margin-bottom: var(--espacio-xxs); /* Espacio entre ítems de lista */
+}
+
+/* Último ítem de lista sin margen inferior */
+li:last-child {
+  margin-bottom: 0;
+}
+
+/* Estilos para texto en negrita y cursiva */
+strong,
+b {
+  font-family: var(--fuente-secundaria);
+  font-weight: 700; /* Más audaz */
+}
+
+em,
+i {
+  font-family: var(--fuente-secundaria);
+  font-style: italic; /* Cursiva */
+}
+
+/* Pequeño texto o notas */
+small {
+  font-family: var(--fuente-secundaria);
+  font-size: var(--tamano-s);
+  font-weight: 400;
+  color: var(--cafe-polleria);
+}
+
+.app {
+ width: 100%;
+ height: calc(-4dvh + 100dvh - 10dvh);
+}

@@ -1,0 +1,90 @@
+/* =========================================================================== */
+/* _variables.css                                                 */
+/* =========================================================================== */
+:root {
+  /* Colores Primarios y Neutros */
+  --blanco: #ffffff;
+  --negro: #1c1c1e; /* Para texto principal, casi negro */
+  --gris-elemento-claro: #ffffff;
+  --gris-borde-sutil: #e5e5ea;
+  --gris-borde-input: #d1d1d6;
+  --gris-hover-sutil: #f2f2f7;
+  --gris-texto-secundario: #8a8a8e;
+  --gris-texto-terciario: #aeaeb2;
+  --gris-fondo-deshabilitado: #efeff4;
+  --cafe-polleria: #6f4c3e;
+  --amarillo-polleria: #fff307;
+  --anaranjado-polleria: #fbab00;
+  --rojo-polleria: #fb1100;
+  --verde: #4caf50;
+  --morado: #810198;
+
+  /* colores claros */
+  --gris-hover: #f2f2f7;
+  --cafe-claro-polleria: #7f5c4a;
+  --amarillo-claro-polleria: #fef9c3;
+  --anaranjado-claro-polleria: #fcd34d;
+  --rojo-claro-polleria: #f87171;
+  --verde-claro: #81c784;
+  --morado-claro: #a155b5;
+
+  /* fondos */
+  --gris-fondo-claro: #f9f9f9;
+  --amarillo-fondo-polleria: #fffdf5;
+  --anaranjado-fondo-polleria: #fffaf2;
+
+  /* colores acentuados */
+  --cafe-oscuro-polleria: #5b3e32;
+  --amarillo-oscuro-polleria: #f4e800;
+  --anaranjado-oscuro-polleria: #f59b0b;
+  --rojo-oscuro-polleria: #d22e00;
+  --verde-oscuro: #1c9022;
+  --morado-oscuro: #670f93;
+
+  /* Fuentes y Tipografía */
+  --fuente-principal: "Poppins", sans-serif;
+  --fuente-secundaria: "Roboto", sans-serif;
+
+  /* Sombras */
+
+  /* Color base de la sombra: negro (0,0,0) con una opacidad del 10% */
+  --color-sombra: rgba(0, 0, 0, 0.1);
+
+  /* Definición de las sombras escalables */
+  --sombra-xs: 0px 1px 2px var(--color-sombra);
+  --sombra-s: 0px 2px 4px var(--color-sombra);
+  --sombra-m: 0px 4px 8px var(--color-sombra);
+  --sombra-l: 0px 6px 12px var(--color-sombra);
+  --sombra-g: 0px 10px 20px var(--color-sombra);
+
+  /* Transiciones */
+  --transicion-suave: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transicion-rapida: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Radios de borde sutiles y escalables */
+  --radio-borde-s: 0.375rem; /* Equivalente a 6px */
+  --radio-borde-m: 0.625rem; /* Equivalente a 10px */
+  --radio-borde-l: 1rem; /* Equivalente a 16px */
+  --radio-borde-pill: 50rem; /* Para formas de píldora */
+  --radio-borde-circulo: 50%; /* No se recomienda en rems, el porcentaje es más fiable */
+
+  /* Escala de espaciado en rems */
+  --espacio-xxs: 0.25rem; /* 4px */
+  --espacio-xs: 0.5rem; /* 8px */
+  --espacio-s: 0.75rem; /* 12px */
+  --espacio-m: 1rem; /* 16px */
+  --espacio-l: 1.5rem; /* 24px */
+  --espacio-xl: 2rem; /* 32px */
+  --espacio-xxl: 3rem; /* 48px */
+
+  /* Escala de tamaño en rems */
+  --tamano-xxs: 0.25rem; /* 4px */
+  --tamano-xs: 0.5rem; /* 8px */
+  --tamano-s: 0.75rem; /* 12px */
+  --tamano-m: 1rem; /* 16px */
+  --tamano-l: 1.5rem; /* 24px */
+  --tamano-xl: 2rem; /* 32px */
+  --tamano-xxl: 3rem; /* 48px */
+  --tamano-xxll: 3.5rem; /* 56px */
+  --tamano-xxxl: 4rem; /* 64px */
+}

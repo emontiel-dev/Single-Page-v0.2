@@ -1,0 +1,60 @@
+.main-header {
+  height: 4dvh;
+  width: 100%;
+  box-shadow: var(--sombra-l);
+  display: flex;
+  padding: var(--espacio-xxs);
+  box-sizing: border-box;
+  gap: var(--espacio-xs);
+  justify-content: center;
+}
+
+
+.main-header h1 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--cafe-oscuro-polleria);
+}
+
+/* ======= Barra de Navegacion ======= */
+.main-nav {
+  height: 10dvh;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--amarillo-fondo-polleria);
+  box-shadow:var(--sombra-l);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.main-nav ul {
+  list-style-type: none;
+  width: 100%;
+  display: flex;
+  padding: var(--espacio-xs);
+  gap: var(--espacio-xs);
+}
+
+.main-nav ul li {
+  width: 4rem;
+  height: 100%;
+  border-radius: var(--radio-borde-m);
+  box-shadow: var(--sombra-m);
+  box-sizing: border-box;
+  padding: var(--espacio-xs);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-xxs);
+}
+
+.main-nav ul li svg {
+  color: var(--cafe-claro-polleria);
+}
+
+.main-nav ul li a {
+  font-size: var(--tamano-s);
+  color: var(--cafe-claro-polleria);
+}
