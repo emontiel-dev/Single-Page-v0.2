@@ -35,7 +35,7 @@
 
   /* colores acentuados */
   --cafe-oscuro-polleria: #5b3e32;
-  --amarillo-oscuro-polleria: #f4e800;
+  --amarillo-oscuro-polleria: #e3d100;
   --anaranjado-oscuro-polleria: #f59b0b;
   --rojo-oscuro-polleria: #d22e00;
   --verde-oscuro: #1c9022;
@@ -87,4 +87,6 @@
   --tamano-xxl: 3rem; /* 48px */
   --tamano-xxll: 3.5rem; /* 56px */
   --tamano-xxxl: 4rem; /* 64px */
+
+  --tamano-main: calc(-1.5rem + 100dvh - 4rem); /* altura de main */
 }

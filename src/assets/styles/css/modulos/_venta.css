@@ -3,6 +3,15 @@
   flex-direction: column-reverse;
   gap: var(--espacio-s);
   padding: var(--espacio-s);
+  height: var(--tamano-main);
+}
+
+@media (min-width: 600px) {
+  .venta-container {
+    flex-direction: row;
+    justify-content: space-around;
+
+  }
 }
 
 /* ===== Estilos contenedor de catálogo ===== */
@@ -16,7 +25,17 @@
   justify-content: center;
 }
 
+
 /* ===== Estilos btns isla de productos ===== */
+
+/* == Contenedor isla == */
+/*.catalogo-container .catalogo-isla {
+  display: flex;  
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: var(--espacio-xxs);
+
+}*/
 
 /* == Contenedor isla == */
 .catalogo-container .catalogo-isla {
@@ -26,6 +45,7 @@
   gap: var(--espacio-xxs);
 
 }
+
 
 /* == btns isla == */
 .catalogo-container .catalogo-isla .btn-isla {
@@ -65,6 +85,15 @@
   gap: var(--espacio-xs);
 }
 
+@media (min-width: 600px) {
+  .catalogo-container .catalogo-grid {
+    /* Define un número fijo de columnas para el modo horizontal */
+    grid-template-columns: repeat(3, 1fr);
+    /* Puedes ajustar '4' por el número de columnas que prefieras para tu diseño */
+    overflow-x: auto; /* Permite el scroll horizontal si es necesario */
+  }
+}
+
 .catalogo-container .catalogo-grid .btn-grid {
   display: flex;
   flex-direction: column;
@@ -99,61 +128,70 @@
   flex-direction: column;
   justify-content: center;
   gap: var(--espacio-s);
-  /* flex-grow se aplica en el contenedor padre, 'venta-container', para la distribución de espacio. */
+  flex-grow: 1;
+  min-height: 0;
 }
 
-.carrito-tabla {
+/* ===== Estilos tabla del carrito ===== */
+.carrito-container .carrito-tabla {
   display: flex;
   flex-direction: column;
   flex-grow: 1; /* Permite que la tabla ocupe el espacio disponible */
-  overflow: auto; /* Oculta el desbordamiento del contenedor de la tabla */
+  min-height: 0;
 }
 
-/* === Contenedor para el scroll de la lista de productos === */
-.lista-items {
-  overflow-y: auto; /* Permite el scroll vertical si es necesario */
-  padding-right: var(--espacio-s); /* Espacio para la barra de scroll */
-}
-
-.cabecera {
+/* ===== Estilos cabecera tabla carrito (Producto - Subtotal) ===== */
+.carrito-tabla .cabecera {
   display: flex;
   justify-content: space-between;
-  padding: 0 var(--espacio-s) var(--espacio-xxs) var(--espacio-s);
   border-bottom: 1px solid var(--gris-borde-sutil);
   border-radius: var(--radio-borde-m) var(--radio-borde-m) 0 0;
   
-  background-color: var(--amarillo-fondo-polleria);
   color: var(--cafe-oscuro-polleria);
   font-weight: 600;
   font-size: var(--tamano-m);
   flex-shrink: 0; /* Asegura que el encabezado no se encoja al hacer scroll */
 }
 
-.fila {
+/* === Contenedor para el scroll de la lista de productos === */
+.carrito-container .lista-items {
+  overflow-y: auto; /* Permite el scroll vertical si es necesario */
+  padding-right: var(--espacio-xs); /* Espacio para la barra de scroll */
+  padding-top: var(--espacio-xxs);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-xs);
+  justify-content: space-around;
+}
+
+/* ===== Estilos filas de la tabla del carrito ===== */
+.carrito-container .lista-items .fila {
   display: flex;
   flex-direction: row;
   align-items: center;
   gap: var(--espacio-s);
-  padding: var(--espacio-xxs) var(--espacio-s);
 }
 
-.fila .producto {
+.carrito-container .lista-items .fila .producto {
   display: flex;
   flex-direction: column;
   flex-grow: 2;
 }
 
-.fila .producto .nombre-corte{
+.carrito-container .lista-items .fila .producto .nombre-corte{
   font-weight: 500;
   font-size: 1.1rem;
 }
 
-.fila .producto .peso-precio{
+.carrito-container .lista-items .fila .producto .peso-precio{
+  padding-left: var(--espacio-xxs);
   font-weight: 500;
   font-size: 0.9rem;
+  color: var(--cafe-oscuro-polleria);
 }
 
-.fila .costo {
+.carrito-container .lista-items .fila .costo {
   flex-grow: 1;
   text-align: right;
   font-weight: 500;
@@ -180,7 +218,7 @@
 }
 
 .carrito-isla .btn-isla svg {
-  width: var(--tamano-l);
+  min-width: var(--tamano-l);
   height: var(--tamano-l);
   color: var(--anaranjado-oscuro-polleria);
   flex-grow: 1;
