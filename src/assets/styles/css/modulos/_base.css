@@ -26,15 +26,18 @@ body {
 
 /* Estilo de la barra de desplazamiento (para navegadores Webkit como Chrome/Safari) */
 body::-webkit-scrollbar,
-.carrito-container .lista-items::-webkit-scrollbar {
+.carrito-container .lista-items::-webkit-scrollbar,
+.catalogo-container .catalogo-grid::-webkit-scrollbar {
   width: var(--tamano-xxs); /* Ancho de la barra de desplazamiento vertical */
 }
 body::-webkit-scrollbar-track,
-.carrito-container .lista-items::-webkit-scrollbar-track {
+.carrito-container .lista-items::-webkit-scrollbar-track,
+.catalogo-container .catalogo-grid::-webkit-scrollbar-track {
   background: transparent; /* Fondo de la pista de la barra */
 }
 body::-webkit-scrollbar-thumb,
-.carrito-container .lista-items::-webkit-scrollbar-thumb {
+.carrito-container .lista-items::-webkit-scrollbar-thumb,
+.catalogo-container .catalogo-grid::-webkit-scrollbar-thumb {
   background-color: var(
     --cafe-claro-polleria
   ); /* Color del "pulgar" de la barra */
@@ -43,7 +46,8 @@ body::-webkit-scrollbar-thumb,
   ); /* Bordes redondeados para el pulgar */
 }
 body::-webkit-scrollbar-thumb:hover,
-.carrito-container .lista-items::-webkit-scrollbar-thumb:hover {
+.carrito-container .lista-items::-webkit-scrollbar-thumb:hover,
+.catalogo-container .catalogo-grid::-webkit-scrollbar-thumb:hover {
   background-color: var(--cafe-oscuro-polleria); /* Color al pasar el ratón */
 }
 

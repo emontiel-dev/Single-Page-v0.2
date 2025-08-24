@@ -6,14 +6,6 @@
   height: var(--tamano-main);
 }
 
-@media (min-width: 600px) {
-  .venta-container {
-    flex-direction: row;
-    justify-content: space-around;
-
-  }
-}
-
 /* ===== Estilos contenedor de catálogo ===== */
 .catalogo-container {
   padding: var(--espacio-s);
@@ -22,37 +14,26 @@
   display: flex;
   flex-direction: column;
   gap: var(--espacio-xs);
-  justify-content: center;
+  justify-content: space-around;
 }
-
 
 /* ===== Estilos btns isla de productos ===== */
 
 /* == Contenedor isla == */
-/*.catalogo-container .catalogo-isla {
-  display: flex;  
-  flex-wrap: nowrap;
-  justify-content: center;
-  gap: var(--espacio-xxs);
-
-}*/
-
-/* == Contenedor isla == */
 .catalogo-container .catalogo-isla {
-  display: flex;  
+  display: flex;
   flex-wrap: nowrap;
   justify-content: center;
   gap: var(--espacio-xxs);
 
 }
-
 
 /* == btns isla == */
 .catalogo-container .catalogo-isla .btn-isla {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  
   padding: var(--espacio-xxs);
   width: auto;
   gap: var(--espacio-xxs);
@@ -65,8 +46,9 @@
 }
 
 .catalogo-container .catalogo-isla .btn-isla svg {
-  width: var(--tamano-l);
-  height: var(--tamano-l);
+  width: var(--tamano-xl);
+  height: var(--tamano-xl);
+
   color: var(--anaranjado-oscuro-polleria);
 }
 
@@ -74,7 +56,8 @@
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
-  max-width: 100%;
+  min-width: var(--tamano-xl);
+  max-width: var(--tamano-xxl);
   color: var(--cafe-oscuro-polleria);
 }
 
@@ -85,15 +68,6 @@
   gap: var(--espacio-xs);
 }
 
-@media (min-width: 600px) {
-  .catalogo-container .catalogo-grid {
-    /* Define un número fijo de columnas para el modo horizontal */
-    grid-template-columns: repeat(3, 1fr);
-    /* Puedes ajustar '4' por el número de columnas que prefieras para tu diseño */
-    overflow-x: auto; /* Permite el scroll horizontal si es necesario */
-  }
-}
-
 .catalogo-container .catalogo-grid .btn-grid {
   display: flex;
   flex-direction: column;
@@ -101,7 +75,7 @@
   justify-content: space-between;
   padding: var(--espacio-xxs) var(--espacio-xs);
   width: 4rem;
-  height: 4rem;
+  height: 3.5rem;
   background-color: var(--amarillo-fondo-polleria);
   border: 0.8px solid var(--gris-borde-sutil);
   border-radius: var(--radio-borde-m);
@@ -128,9 +102,9 @@
   flex-direction: column;
   justify-content: center;
   gap: var(--espacio-s);
-  flex-grow: 1;
   min-height: 0;
 }
+
 
 /* ===== Estilos tabla del carrito ===== */
 .carrito-container .carrito-tabla {
